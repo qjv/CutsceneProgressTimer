@@ -1,0 +1,22 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <Use_Dalamud_ImGui>true</Use_Dalamud_ImGui>
+
+    <Author>tulio</Author>
+    <Name>Cutscene Progress Timer</Name>
+    <InternalName>CutsceneProgressTimer</InternalName>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <DalamudApiLevel>15</DalamudApiLevel>
+    <Punchline>Shows AFK time remaining during MSQ roulette cutscenes.</Punchline>
+    <Description>Adds a top-screen progress bar while you are in unskippable cutscenes in Castrum Meridianum, the Praetorium, and the Porta Decumana.</Description>
+    <RepoUrl>https://github.com/qjv/CutsceneProgressTimer</RepoUrl>
+    <Tags>cutscene;timer;praetorium;castrum;porta;msq</Tags>
+    <CategoryTags>utility</CategoryTags>
+  </PropertyGroup>
+</Project>
